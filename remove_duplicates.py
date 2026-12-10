@@ -1,3 +1,4 @@
+# Automated duplicate removal for Agile Data Science Activity 3.2
 import pandas as pd
 
 def remove_duplicates(df):
